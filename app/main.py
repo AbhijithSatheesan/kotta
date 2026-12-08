@@ -3,7 +3,7 @@ from app.api.client import router as client_router
 from app.api.auth import router as auth_router
 from app.core.database import engine, Base
 from app.core.admin import setup_admin
-from app.api import currency, user_group, application
+from app.api import currency, user_group, application,wallet
 
 
 # Create tables in SQLite (for development setup)
@@ -27,6 +27,9 @@ app.include_router(user_group.router)
 
 # Application
 app.include_router(application.router)
+
+# Wallet
+app.include_router(wallet.router)
 
 @app.get("/")
 def read_root():

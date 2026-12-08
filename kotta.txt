@@ -28,5 +28,5 @@
       "is_active": true
     }
   ],
-  "api_secret": "kotta_sk_mJmLQOLSqO5-oxxorFk1q88cvabO4WUBOBGLDgQH7wc"
+  "api_secret": "kotta_sk_ezATKG3ELtueImja-ghkra_9_0vGi5iB55Y5zUNHj7A"
 }
