@@ -1,0 +1,32 @@
+{
+  "id": 2,
+  "client_id": "25e3f32b-144f-4012-bb33-f70cb66da172",
+  "user_group_id": 1,
+  "name": "Respawn Nation Web",
+  "api_key": "kotta_pk_7rtPDJwvtE-6HhPc7XHKOP8hW1UXW8kg",
+  "is_active": true,
+  "created_at": "2026-11-17T15:45:40",
+  "currency_links": [
+    {
+      "currency_code": "GL",
+      "is_active": true
+    },
+    {
+      "currency_code": "RE",
+      "is_active": true
+    },
+    {
+      "currency_code": "RES",
+      "is_active": false
+    },
+    {
+      "currency_code": "RET",
+      "is_active": true
+    },
+    {
+      "currency_code": "RETP",
+      "is_active": true
+    }
+  ],
+  "api_secret": "kotta_sk_mJmLQOLSqO5-oxxorFk1q88cvabO4WUBOBGLDgQH7wc"
+}

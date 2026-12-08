@@ -1,6 +1,7 @@
 import uuid
 from datetime import datetime
 from sqlalchemy import Column, String, DateTime, Enum
+from sqlalchemy.orm import relationship
 import enum
 from app.core.database import Base
 
@@ -28,3 +29,12 @@ class Client(Base):
 
     created_at = Column(DateTime, default= lambda: datetime.now(), nullable= False)
     updated_at = Column(DateTime, default= lambda: datetime.now(), onupdate= lambda: datetime.now(), nullable= False)
+
+    # Relationships
+    user_groups = relationship("UserGroup", back_populates="client", cascade="all, delete-orphan")
+    currencies = relationship("Currency", back_populates="client", cascade="all, delete-orphan")
+    applications = relationship("Application", back_populates="client", cascade="all, delete-orphan")
+
+    def __str__(self) -> str:
+        return f"{self.company_name} ({self.email})"
+
